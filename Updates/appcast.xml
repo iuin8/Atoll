@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Atoll</title>
+        <item>
+            <title>3.2.0-fork.1</title>
+            <pubDate>Mon, 28 Dec 2026 16:54:59 +0800</pubDate>
+            <link>https://github.com/iuin8/Atoll</link>
+            <sparkle:version>20261228001</sparkle:version>
+            <sparkle:shortVersionString>3.2.0-fork.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/iuin8/Atoll/releases/download/v3.2.0-fork.1/Atoll-3.2.0-fork.1.zip" length="27806000" type="application/octet-stream" sparkle:edSignature="dqZthkyJwvllVRR/a2GSEaAI6wPiUWQJM/JFYbGUhkUa0V+R2h9Oq2jjLYZQIU3KuWFhw/8sQZBVsoSLObFOAg=="/>
+        </item>
+    </channel>
+</rss>
